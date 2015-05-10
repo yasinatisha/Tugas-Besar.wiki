@@ -3,7 +3,7 @@
 ### 2.	Yasina Tisha Karina	201410370311105
 ### 3.	Tuti Karentia		201410370311134
 
-### ink github 	: https://github.com/yasinatisha/Tugas-Besar.git
+### Link github 	: https://github.com/yasinatisha/Tugas-Besar.git
 ### Progres Ke 	: 1
 ### Topik	:  Class Obyek, Array dan Enkapsulasi
 
