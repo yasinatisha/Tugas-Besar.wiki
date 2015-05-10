@@ -2,7 +2,7 @@
 ## 1. PRIYO ARI WIBOWO (201410370311138)
 ## 2. MOZAZE SANORA PUTRA (201410370311137)
 ## 3. ALIM ALFATH LATIEF (201410370311135)
-### LINK GITHUB	: https://github.com/galihww/TugasBesar.git
+### LINK GITHUB	: https://github.com/riyoari/jadi-satu/tree/master/jadi%20satu.git
 ### PROGRES KE	: 1
 ### TOPIK	: Class, Obyek, Enkapsulasi dan Desain GUI
 ## NO	ASPEK PENILAIAN	HASIL
