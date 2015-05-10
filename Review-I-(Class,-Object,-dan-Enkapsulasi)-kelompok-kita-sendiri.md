@@ -3,9 +3,9 @@
 ## 2.	Yasina Tisha Karina	201410370311105
 ## 3.	Tuti Karentia		201410370311134
 
-*Link github 	: https://github.com/yasinatisha/Tugas-Besar.git
-*Progres Ke 	: 1
-*Topik	:  Class Obyek, Array dan Enkapsulasi
+>ink github 	: https://github.com/yasinatisha/Tugas-Besar.git
+>Progres Ke 	: 1
+>Topik	:  Class Obyek, Array dan Enkapsulasi
 
 No	 Aspek Penilaian	Hasil
 1	Nama Class dan Obyek sesuai dengan rancangan	Sesuai
