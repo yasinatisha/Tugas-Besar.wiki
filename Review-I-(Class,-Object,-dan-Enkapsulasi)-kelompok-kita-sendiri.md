@@ -7,9 +7,9 @@
 >Progres Ke 	: 1
 >Topik	:  Class Obyek, Array dan Enkapsulasi
 
-No	 Aspek Penilaian	Hasil
-1	Nama Class dan Obyek sesuai dengan rancangan	Sesuai
-2	Jumlah class dan Objek sesuai dengan rancangan	Sesuai
+## No	 Aspek Penilaian	Hasil
+### 1	Nama Class dan Obyek sesuai dengan rancangan	Sesuai
+### 2	Jumlah class dan Objek sesuai dengan rancangan	Sesuai
 3	Method InsertIndentitasRuangKelas() berfungsi untuk Menginputkan dan menampilkan identitas ruang kelas seperti  nama ruang, lokasi ruang dan nama fakultas 	Sesuai
 4	Method KondisiRuangKelas() berfungsi untuk pengondisian inputan dan mencetak data dari inputaan tersebut seperti  panjang,luas,rasio, jumlahpintu, jumlahjendela.	Sesuai
 5	Method JumlahKondisiPosisiSarana() berfungsi untuk menginputkan dan menampilkan jumlah kondisi dan posisi sarana yang ada pada ruang kelas 	Sesuai
