@@ -1,8 +1,7 @@
-Welcome to the Tugas-Besar wiki!
-NAMA ANGGOTA :
-1.	 azizatul Muawanah	201410370311101
-2.	Yasina Tisha Karina	201410370311105
-3.	Tuti Karentia		201410370311134
+#  NAMA ANGGOTA :
+## 1.	 azizatul Muawanah	201410370311101
+## 2.	Yasina Tisha Karina	201410370311105
+## 3.	Tuti Karentia		201410370311134
 
 Link github 	: https://github.com/yasinatisha/Tugas-Besar.git
 Progres Ke 	: 1
