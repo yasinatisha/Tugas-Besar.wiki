@@ -1,5 +1,5 @@
 #  NAMA ANGGOTA :
-### 1.	 azizatul Muawanah	201410370311101
+### 1.	Azizatul Muawanah	201410370311101
 ### 2.	Yasina Tisha Karina	201410370311105
 ### 3.	Tuti Karentia		201410370311134
 
